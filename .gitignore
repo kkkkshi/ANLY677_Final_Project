@@ -1,0 +1,17 @@
+# macOS / archive junk
+.DS_Store
+__MACOSX/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Data & model weights (not tracked; see README)
+projectdataset/
+save_model/
+save_model_*/
+*.pth
+
+# Scratch
+_work/
